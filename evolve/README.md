@@ -1,3 +1,53 @@
+# EVOLVE
+
+A personal development RPG web app — complete real-world quests to grow your
+character's attributes and earn XP.
+
+## Stack
+
+React 19 · TypeScript · Vite · Tailwind CSS v4 · React Router · Zustand
+
+## Progress
+
+- **Phase 1** — Project foundation (Vite + React + TS + Tailwind v4 setup)
+- **Phase 2** — Design system (color/typography/spacing tokens, Button, Card,
+  Badge, ProgressBar, design-system preview page)
+- **Phase 3** — Dashboard prototype (app shell with sidebar/mobile nav,
+  character overview with viewer placeholder, attributes, today's quests,
+  recent activity)
+- **Phase 4, Task 1** — Quest Journal (routing, quest CRUD with archive/restore,
+  create/edit modal form, search + filters, Zustand store with localStorage
+  persistence)
+- **Phase 5, Task 1** — Quest completion engine (completion records with quest
+  snapshots, daily/weekly/Monday-start/milestone recurrence, undo via reversal,
+  completion logging dialog for duration/quantity quests, activity feed from
+  real records, Vitest suite for domain rules)
+- **Phase 5, Task 2** — XP transaction ledger (append-only reward/reversal
+  transactions derived from completion snapshots, atomic completion+reward,
+  balance selectors, v0→v1 migration rebuilding XP from existing completions,
+  XP history UI, mock level indicators hidden pending the leveling phase)
+- **Phase 5, Task 3** — Progression engine (character/attribute level curves,
+  rank thresholds, closed-form level calculation, ledger-derived selectors,
+  progression diff utility, functional Character and Attributes pages)
+- **Phase 5, Task 4** — Reward experience (transient reward events emitted on
+  committed completions, priority-based celebrations rank > level-up >
+  attribute > completion, queued non-overlapping modals, auto-dismissing
+  toasts, neutral reversal feedback, Motion-powered animations, animated XP
+  counters, reduced-motion support)
+- **Phase 6, Task 1** — 3D foundation (three.js + React Three Fiber + drei,
+  procedural placeholder humanoid, orbit controls, GLB loader architecture,
+  asset configuration with provenance, WebGL/error fallbacks, dev-only
+  /dev/character-studio preview)
+
+## Commands
+
+- `npm run dev` — dev server
+- `npm run build` — typecheck + production build
+- `npm run lint` — ESLint
+- `npm test` — Vitest unit tests
+
+---
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.

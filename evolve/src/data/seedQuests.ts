@@ -1,0 +1,87 @@
+import type { QuestDefinition } from '../types'
+
+const now = () => new Date().toISOString()
+
+/**
+ * Sample quests used only when no persisted quest state exists.
+ * The store seeds from this list on first run.
+ */
+export const seedQuests: QuestDefinition[] = [
+  {
+    id: 'seed-quest-workout',
+    title: 'Complete a workout',
+    description: 'Any deliberate physical training session.',
+    primaryAttribute: 'strength',
+    questType: 'daily',
+    completionMethod: 'simple',
+    difficulty: 'normal',
+    status: 'active',
+    createdAt: now(),
+    updatedAt: now(),
+  },
+  {
+    id: 'seed-quest-read',
+    title: 'Read 10 pages',
+    description: 'Fiction or nonfiction — just keep the streak alive.',
+    primaryAttribute: 'intelligence',
+    questType: 'daily',
+    completionMethod: 'quantity',
+    difficulty: 'easy',
+    targetValue: 10,
+    targetUnit: 'pages',
+    status: 'active',
+    createdAt: now(),
+    updatedAt: now(),
+  },
+  {
+    id: 'seed-quest-study',
+    title: 'Study for 30 minutes',
+    primaryAttribute: 'focus',
+    questType: 'daily',
+    completionMethod: 'duration',
+    difficulty: 'normal',
+    targetValue: 30,
+    targetUnit: 'minutes',
+    status: 'active',
+    createdAt: now(),
+    updatedAt: now(),
+  },
+  {
+    id: 'seed-quest-tasks',
+    title: 'Complete planned tasks',
+    primaryAttribute: 'discipline',
+    questType: 'daily',
+    completionMethod: 'simple',
+    difficulty: 'normal',
+    status: 'active',
+    createdAt: now(),
+    updatedAt: now(),
+  },
+  {
+    id: 'seed-quest-weekly-review',
+    title: 'Weekly life review',
+    description: 'Reflect on wins, losses and lessons from the week.',
+    primaryAttribute: 'focus',
+    questType: 'weekly',
+    completionMethod: 'duration',
+    difficulty: 'challenging',
+    targetValue: 1,
+    targetUnit: 'hours',
+    status: 'active',
+    createdAt: now(),
+    updatedAt: now(),
+  },
+  {
+    id: 'seed-quest-5k',
+    title: 'Run a 5K',
+    primaryAttribute: 'vitality',
+    questType: 'milestone',
+    completionMethod: 'quantity',
+    difficulty: 'epic',
+    targetValue: 5,
+    targetUnit: 'km',
+    status: 'active',
+    createdAt: now(),
+    updatedAt: now(),
+  },
+]
